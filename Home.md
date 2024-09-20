@@ -16,4 +16,4 @@ You can invite VStreams by click [this link](https://discord.com/oauth2/authoriz
 - after that try using `/get-stream` to check that the configuration has been set up
 
 ## Developer
-The developer of this source-code is [Sakamura](https://discordapp.com/users/880055530721247253) with [moru](https://discordapp.com/users/725988982478995517).
+The developer of this [Discord](https://discord.com/) bot is [Sakamura](https://discordapp.com/users/880055530721247253) with [moru](https://discordapp.com/users/725988982478995517).
