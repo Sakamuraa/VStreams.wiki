@@ -7,7 +7,7 @@ You can invite VStreams by click [this link](https://discord.com/oauth2/authoriz
 
 ## List of Commands
 ### Config
-`config`, `edit-config`, `get-config`, `remove-config`
+`config`, `config-upcoming`, `edit-config`, `get-config`, `remove-config`
 ### Miscellaneous
 `help`, `about`, `ping`
 
