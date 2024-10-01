@@ -3,7 +3,7 @@
 Quick and dirty, simple [Discord](https://discord.com/) bot that polls the YouTube Data API and will post notifications to Discord chats. <br>
 For more information join our [Discord server](https://discord.gg/Vjsgu3c8B4).
 ### Invite VStreams
-You can invite VStreams by click [this link](https://discord.com/oauth2/authorize?client_id=1271656850479386737&permissions=288681168&scope=applications.commands%20bot).
+You can invite VStreams by click [this link](https://discord.com/oauth2/authorize?client_id=1271656850479386737&permissions=8&scope=applications.commands%20bot).
 
 ## List of Commands
 ### Config
