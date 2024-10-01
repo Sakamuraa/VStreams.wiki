@@ -13,7 +13,13 @@ You can invite VStreams by click [this link](https://discord.com/oauth2/authoriz
 
 ## How to Setup configuration
 - use `/config` and fill in all the required column
-- after that try using `/get-stream` to check that the configuration has been set up
+- after that try using `/get-config` to check that the configuration has been set up
+
+## Config/Edit Config Placeholder
+- {mention} - Mentioned role
+- {channel_name} - Youtube channel name
+- {video_title} - Live video title
+- {video_URL} - Live video URL
 
 ## Developer
 The developer of this [Discord](https://discord.com/) bot is [Sakamura](https://discordapp.com/users/880055530721247253) with [moru](https://discordapp.com/users/725988982478995517).
