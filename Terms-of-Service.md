@@ -1,4 +1,3 @@
-## Terms of Service (ToS) for VStreams <br>
 Effective Date: October 23, 2024 <br>
 ## Introduction <br>
 Welcome to VStreams, a bot that provides YouTube notifications directly to Discord channels. By using VStreams (the "Bot"), you agree to be bound by these Terms of Service ("Terms") and comply with them in your use of the Bot. These Terms govern your access to and use of VStreams, so please read them carefully.
