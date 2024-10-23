@@ -26,7 +26,7 @@ YouTube channel data: VStreams accesses publicly available YouTube data, includi
 Discord server data: The Bot stores certain configuration data such as channel IDs, server IDs, and notification preferences to enable its functionality.
 VStreams does not share or sell any personal data with third parties. All data collected is used exclusively to deliver the bot's functionality within Discord servers.
 
-For more details on data handling, refer to our [Privacy Policy](https://github.com/Sakamuraa/VStreams/wiki).
+For more details on data handling, refer to our [Privacy Policy](https://github.com/Sakamuraa/VStreams/wiki/Privacy-Policy).
 
 ### 6. Content Ownership <br>
 All content delivered via VStreams (e.g., YouTube video titles, descriptions, etc.) remains the intellectual property of YouTube and the content creators. VStreams acts as a delivery mechanism and does not claim any ownership over the content shared.
