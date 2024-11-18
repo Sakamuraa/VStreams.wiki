@@ -21,6 +21,7 @@ You can invite VStreams by click [this link](https://discord.com/oauth2/authoriz
 - {channel_name} - Youtube channel name
 - {video_title} - Live video title
 - {video_URL} - Live video URL
+- \n - For new line
 
 ## Developer
 The developer of this [Discord](https://discord.com/) bot is [Sakamura](https://discordapp.com/users/880055530721247253) with [moru](https://discordapp.com/users/725988982478995517).
