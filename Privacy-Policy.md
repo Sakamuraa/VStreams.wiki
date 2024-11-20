@@ -73,4 +73,4 @@ If you have any questions or concerns about this Privacy Policy or how we handle
 
 - Discord: [VStreams Support](https://discord.gg/Vjsgu3c8B4)<br>
 ##
-**Acknowledgment:** By using VStreams, you acknowledge that you have read and understood this Privacy Policy and agree to its [terms](https://github.com/Sakamuraa/VStreams/wiki/Term-of-Service).
+**Acknowledgment:** By using VStreams, you acknowledge that you have read and understood this Privacy Policy and agree to its [terms](https://github.com/Sakamuraa/VStreams/wiki/Terms-of-Service).
