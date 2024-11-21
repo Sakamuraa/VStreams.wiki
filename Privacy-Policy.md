@@ -55,7 +55,7 @@ You may have certain rights related to the data we collect, depending on your lo
 - Deletion: You may request that we delete your data, especially if you remove VStreams from your server.
 - Opt-Out: You can remove VStreams from your Discord server at any time to stop data collection and notifications.<br>
 ###
-To exercise any of these rights, please contact us at the email provided in the Contact Information section below.
+To exercise any of these rights, please contact us in the Contact Information section below.
 
 ## 7. Third-Party Links
 VStreams may post links to external websites or content (e.g., YouTube videos). We are not responsible for the privacy practices of third-party websites and encourage users to review the privacy policies of any websites they visit.
