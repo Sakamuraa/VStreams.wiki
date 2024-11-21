@@ -9,7 +9,7 @@ By adding VStreams to your Discord server, using the Bot, or interacting with it
 We reserve the right to change or modify these Terms at any time. We will notify users of any significant changes, but it is your responsibility to review the Terms regularly. Continued use of the Bot after changes have been posted constitutes your acceptance of those changes.
 
 ### 3. Description of Service <br>
-VStreams is a Discord bot that provides real-time notifications of YouTube livestreams, videos, and other content, posting them directly to Discord channels. The Bot allows users to configure YouTube channels they want to receive notifications from.
+VStreams is a Discord bot that provides real-time notifications of YouTube livestreams, posting them directly to Discord channels. The Bot allows users to configure YouTube channels they want to receive notifications from.
 
 ### 4. User Responsibilities <br>
 As a user of VStreams, you agree to the following:
@@ -22,8 +22,8 @@ You will not attempt to exploit, hack, or reverse-engineer the Bot in any manner
 ### 5. Data Collection and Usage <br>
 VStreams collects and uses the following data to provide services:
 
-YouTube channel data: VStreams accesses publicly available YouTube data, including video titles, livestream statuses, and descriptions, to post notifications in Discord servers.
-Discord server data: The Bot stores certain configuration data such as channel IDs, server IDs, and notification preferences to enable its functionality.
+**YouTube channel data:** VStreams accesses publicly available YouTube data, including video titles, livestream statuses, and descriptions, to post notifications in Discord servers. <br>
+**Discord server data:** The Bot stores certain configuration data such as channel IDs, server IDs, and notification preferences to enable its functionality.
 VStreams does not share or sell any personal data with third parties. All data collected is used exclusively to deliver the bot's functionality within Discord servers.
 
 For more details on data handling, refer to our [Privacy Policy](https://github.com/Sakamuraa/VStreams/wiki/Privacy-Policy).
