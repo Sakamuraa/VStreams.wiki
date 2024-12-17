@@ -1,1 +1,1 @@
-<p align="center"><b> VStreams © 2024 ONHEIL Inc.</P>
+<p align="center"><b> Copyright © 2024 ONHEIL Corp., all rights reserved.</P>
