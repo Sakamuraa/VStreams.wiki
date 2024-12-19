@@ -16,9 +16,9 @@ You can invite VStreams by click [this link](https://discord.com/oauth2/authoriz
 - after that try using `/get-config` to check that the configuration has been set up
 ### Config/Edit Config Messages Placeholder
 - {mention} - Mentioned role
-- {channel_name} - Youtube channel name
-- {video_title} - Live video title
-- {video_URL} - Live video URL
+- {name} - Youtube channel name
+- {title} - Live video title
+- {url} - Live video URL
 - \n - For new line
 
 ## Developer
