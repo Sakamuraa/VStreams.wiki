@@ -1,1 +1,1 @@
-<p align="center"><b> Copyright © 2024 ONHEIL Corp.</P>
+<p align="center"><b>© 2024 ONHEIL Corp.</P>
