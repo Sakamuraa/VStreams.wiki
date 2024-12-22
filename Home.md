@@ -12,8 +12,8 @@ You can invite VStreams by click [this link](https://discord.com/oauth2/authoriz
 `help`, `about`, `afk set`, `afk list`, `jointocreate create`, `jointocreate list`, `jointocreate remove`, `ping`, `reactionrole add`, `reactionrole remove`, `specs`
 
 ## How to Setup configuration
-- use `/config` and fill in all the required column
-- after that try using `/get-config` to check that the configuration has been set up
+- use `/config add` and fill in all the required column
+- after that try using `/config settings` to check that the configuration has been set up
 ### Config/Edit Config Messages Placeholder
 - {mention} - Mentioned role
 - {name} - Youtube channel name
