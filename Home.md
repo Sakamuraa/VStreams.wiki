@@ -7,9 +7,9 @@ You can invite VStreams by click [this link](https://discord.com/oauth2/authoriz
 
 ## List of Commands
 ### Config
-`config`, `config-upcoming`, `edit-config`, `get-config`, `remove-config`
+`config add`, `config edit`, `config remove`, `config settings`, `config upcoming`
 ### Miscellaneous
-`help`, `about`, `ping`
+`help`, `about`, `afk set`, `afk list`, `jointocreate create`, `jointocreate list`, `jointocreate remove`, `ping`, `reactionrole add`, `reactionrole remove`, `specs`
 
 ## How to Setup configuration
 - use `/config` and fill in all the required column
