@@ -78,6 +78,6 @@ We encourage you to review this Privacy Policy periodically for any updates.
 ## 10. Contact Information
 If you have any questions or concerns about this Privacy Policy or how we handle your data, please contact us at:
 
-- Discord: [VStreams support](https://discord.gg/Vjsgu3c8B4)<br>
+- Discord: [VStreams support server](https://discord.gg/Vjsgu3c8B4)<br>
 ##
 **Acknowledgment:** By using VStreams, you acknowledge that you have read and understood this Privacy Policy and agree to its [terms](https://github.com/Sakamuraa/VStreams/wiki/Terms-of-Service).
