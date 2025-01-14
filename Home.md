@@ -8,6 +8,9 @@ VStreams is now available for invite and public use, feel free to use it or shar
 **Q: Why i must grant VStreams with Administrator perms?** <br> 
 **A: If you are unsure about the "Administrator" perms and/or why you must grant the Administrator perms, please read the VSreams [Privacy Policy](https://github.com/Sakamuraa/VStreams/wiki/Privacy-Policy).**
 
+# Suggestion/Support Discord server
+https://discord.com/invite/Vjsgu3c8B4
+
 # List of Commands
 ## YouTube Configuration
 `ytconfig track`, `ytconfig edit`, `ytconfig untrack`, `ytconfig settings`, `ytconfig upcoming`
