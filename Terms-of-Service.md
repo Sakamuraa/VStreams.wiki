@@ -43,7 +43,8 @@ VStreams is provided "as is" and "as available." The developers make no warranty
 We reserve the right to terminate or restrict access to VStreams without prior notice if we determine that you have violated these Terms or engaged in harmful or illegal behavior. You may also remove the Bot from your server at any time to cease using the service.
 
 ### 10. Contact Information <br>
-If you have any questions or concerns about these Terms, please contact the developer at our [support server](https://discord.gg/Vjsgu3c8B4).
+If you have any questions or concerns about these Terms, please contact us at:
 
-### Acknowledgment
-By using VStreams, you acknowledge that you have read and understood these Terms of Service and agree to be bound by them.
+- Discord: [VStreams support server](https://discord.gg/Vjsgu3c8B4)<br>
+##
+**Acknowledgment:** By using VStreams, you acknowledge that you have read and understood these Terms of Service and agree to be bound by them.
