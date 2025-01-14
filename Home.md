@@ -9,7 +9,7 @@ VStreams is now available for invite and public use, feel free to use it or shar
 **A: If you are unsure about the "Administrator" perms and/or why you must grant the Administrator perms, please read the VSreams [Privacy Policy](https://github.com/Sakamuraa/VStreams/wiki/Privacy-Policy).**
 
 # Suggestion/Support Discord server
-https://discord.com/invite/Vjsgu3c8B4
+[![Join Discord](https://img.shields.io/badge/Join-Discord-7289da?style=for-the-badge&logo=discord)](https://discord.com/invite/Vjsgu3c8B4)
 
 # List of Commands
 ## YouTube Configuration
