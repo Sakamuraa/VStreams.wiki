@@ -31,4 +31,4 @@ VStreams is now available for invite and public use, feel free to use it or shar
 <div align="left">
   <p> <a href="https://tako.id/Sakamura"><img src="https://assets.tako.id/logo.png" height="30" alt="tako" /></a> &#10240&#10240 <a href="https://trakteer.id/sakamura"><img src="https://trakteer.id/images/mix/navbar-logo-lite.png" height="30" alt="trakteer" /></a> </p>
 </div> <br>
-<p class="font-class">The developer of this <a href="https://discord.com/">Discord</a> bot is <a href="https://discordapp.com/users/880055530721247253">Sakamura</a> with <a href="https://discordapp.com/users/725988982478995517">moru</a>.</p>
+<p class="font-class">The developer of this <a href="https://discord.com/">Discord</a> bot is <a href="https://sakamura.dynv6.net/">Sakamura</a> with <a href="https://discordapp.com/users/725988982478995517">moru</a>.</p>
