@@ -1,1 +1,0 @@
-<p align="center"><b>© 2025 ONHEIL Corp.</P>
