@@ -1,0 +1,1 @@
+<p align="center"><b>© 2025 Skynet Reborn Virtual</p>
