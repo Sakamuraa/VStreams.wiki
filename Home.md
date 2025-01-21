@@ -29,10 +29,10 @@ VStreams covers a pretty wide range of functionality, so not all features are ne
     - Currently supports Twitter (limited)
 - ## General Utility
   - ***Join To Create***
-    - Configure join-to-create voice channel in you Discord server
+    - Configure join-to-create voice channel in your Discord server
     - Each server limited to 3 configuration (3 join-to-create channels)
   - ***Reaction Role***
-    - Setup reaction role your Discord server
+    - Setup reaction role for your Discord server
     - Unlimited mumber of use
 
 # Development 
