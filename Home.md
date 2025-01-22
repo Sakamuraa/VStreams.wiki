@@ -27,6 +27,7 @@ VStreams covers a pretty wide range of functionality, so not all features are ne
     - Post information when specific users post a Tweet!
     - Available feeds for tracking are highly limited in 2024, as Twitter has made it very difficult to access their data.
     - Currently supports Twitter (limited)
+    - See list of supported language translation in [lang.json](https://github.com/Sakamuraa/VStreams/blob/main/lang.json) file
 - ## General Utility
   - ***Join To Create***
     - Configure join-to-create voice channel in your Discord server
