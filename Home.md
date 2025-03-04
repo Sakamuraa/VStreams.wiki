@@ -1,6 +1,6 @@
 ###
 # VStreams <br>
-<img src="https://sakamura.dynv6.net/images/VStreams.png" width="100" height="100"> <br>
+<img src="https://i.imgur.com/l9AxSYS.png" width="100" height="100"> <br>
 VStreams is a publicly-hosted chat bot for your [Discord](https://discord.com/) server. <br>
 # Add VStreams to your Discord server
 VStreams is now available for invite and public use, feel free to use it or share it. <br><br>
@@ -21,7 +21,7 @@ VStreams covers a pretty wide range of functionality, so not all features are ne
   - ***Livestream/Video notifications***
     - Post information on specific streams while they are live
     - Optionally mention a role when they become live
-    - Currently supports YouTube livestreams, and premieres.
+    - Currently supports YouTube livestreams, and premieres (premiere is under maintenance).
 
   - ***Social media feed update notifications***
     - Post information when specific users post a Tweet!
